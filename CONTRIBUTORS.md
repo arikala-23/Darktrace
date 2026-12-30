@@ -95,7 +95,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Anushka Mukherjee | [1810anushka](https://github.com/1810anushka) | 1810.anushka@gmail.com |
 | Add your name | [NasrathShaik002](https://github.com/NasrathShaik002) | nasrathshaik91@gmail.com |
 | Add your name | [rishi-03-08](https://github.com/rishi-03-08) | rishmitharavinder3@gmail.com |
-| Arikala Varun | [arikala-23](https://github.com/arikala-23) | varunarikala@gmail.com |
+| Varun Arikala | [arikala-23](https://github.com/arikala-23) | varunarikala@gmail.com |
 
 
 
